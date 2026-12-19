@@ -6,6 +6,8 @@ Curated by [fastc-lang](https://github.com/fastc-lang). We maintain [fastC](http
 
 Status markers: 🗄️ archived · 💤 no commits in two years.
 
+See the [comparison tables](COMPARISON.md) for side-by-side features, verification approaches and trade-offs of the most notable projects.
+
 ## Contents
 
 - [Compile to C](#compile-to-c)
@@ -16,6 +18,7 @@ Status markers: 🗄️ archived · 💤 no commits in two years.
 - [Designed for AI agents](#designed-for-ai-agents)
 - [Proof assistants and verified compilation](#proof-assistants-and-verified-compilation)
 - [Libraries worth vendoring](#libraries-worth-vendoring)
+- [Comparison tables](#comparison-tables)
 - [Contributing](#contributing)
 
 ## Compile to C
@@ -45,7 +48,7 @@ Languages whose compiler output is C you can read, audit and build with any C to
 - [Odin](https://github.com/odin-lang/Odin) - Data-oriented C alternative.
 - [C2](https://github.com/c2lang/c2compiler) - C evolution with modules and no headers.
 - [Cone](https://github.com/jondgoodwin/cone) - Safe systems language with gradual memory management.
-- [Vale](https://github.com/ValeLang/Vale) - Memory-safe systems language using generational references and regions.
+- [Vale](https://github.com/ValeLang/Vale) - 🗄️ Memory-safe systems language using generational references and regions.
 - [Ante](https://github.com/jfecher/ante) - Safe, low-level functional language.
 - [Hylo](https://github.com/hylo-lang/hylo-new) - Mutable value semantics instead of references.
 - [Carbon](https://github.com/carbon-language/carbon-lang) - Experimental successor to C++.
@@ -113,8 +116,12 @@ Small, permissively licensed C libraries with no build scripts: good references 
 
 - [cJSON](https://github.com/DaveGamble/cJSON) - Ultralightweight JSON parser in ANSI C.
 - [json.h](https://github.com/sheredom/json.h) - Single-header JSON parser.
-- [tiny-regex-c](https://github.com/kokke/tiny-regex-c) - Small, portable regex engine.
+- [tiny-regex-c](https://github.com/kokke/tiny-regex-c) - 💤 Small, portable regex engine.
 - [SQLite](https://sqlite.org) - The most deployed database, as a single C file.
+
+## Comparison tables
+
+[COMPARISON.md](COMPARISON.md) compares the most notable projects side by side: compile-to-C and C-successor languages, verification approaches, languages designed for AI agents, and a strengths and trade-offs table. Every cell is sourced from the project's own docs.
 
 ## Contributing
 
