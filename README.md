@@ -26,7 +26,7 @@ See the [comparison tables](COMPARISON.md) for side-by-side features, verificati
 Languages whose compiler output is C you can read, audit and build with any C toolchain.
 
 - [Wuffs](https://github.com/google/wuffs) - Safe language for parsing untrusted file formats. Compile-time bounds and overflow proofs, emits readable C. Used in production in Chromium.
-- [fastC](https://github.com/fastc-lang/fastC) - Capability-typed I/O, mandatory `@requires`/`@ensures` contracts (syntactic, Z3, runtime), no executable build scripts. Emits C11.
+- [fastC](https://github.com/fastc-lang/fastC) - Capability-typed I/O, mandatory `@requires`/`@ensures` contracts (syntactic, interval, bit-precise Z3 with counterexamples, runtime), no executable build scripts. Emits C11.
 - [Austral](https://github.com/austral/austral) - Linear types and capability-based security, with a C backend.
 - [Koka](https://github.com/koka-lang/koka) - Effect-typed functional language, compiles to C with Perceus reference counting.
 - [Nim](https://github.com/nim-lang/Nim) - Systems language with a C backend and macros.
@@ -94,7 +94,7 @@ Languages whose compiler output is C you can read, audit and build with any C to
 A new category: languages that optimise for code an agent writes and a human reviews.
 
 - [Vera](https://github.com/aallan/vera) - Mandatory contracts proved with Z3 or checked at runtime, typed effects, ships an Agent Skill. Compiles to WASM.
-- [fastC](https://github.com/fastc-lang/fastC) - Capability signatures a reviewer can read, contracts, MCP server and JSON diagnostics. Compiles to C11.
+- [fastC](https://github.com/fastc-lang/fastC) - Capability signatures a reviewer can read, contracts with counterexamples from `fastc prove`, MCP server, Agent Skill and JSON diagnostics. Compiles to C11.
 - [Aver](https://github.com/jasisz/aver) - Effects in signatures, verify blocks and Lean proof export.
 - [Deed](https://github.com/deed-lang/deed) - Contracts, effect rows and explicit capabilities, built for code agents write and humans review.
 - [Fire](https://github.com/justrach/firelang) - Contracts and theorems for AI agents, native and WASM output.
