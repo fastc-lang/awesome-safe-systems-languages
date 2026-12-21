@@ -94,7 +94,7 @@ Languages whose compiler output is C you can read, audit and build with any C to
 A new category: languages that optimise for code an agent writes and a human reviews.
 
 - [Vera](https://github.com/aallan/vera) - Mandatory contracts proved with Z3 or checked at runtime, typed effects, ships an Agent Skill. Compiles to WASM.
-- [fastC](https://github.com/fastc-lang/fastC) - Capability signatures a reviewer can read, contracts with counterexamples from `fastc prove`, mutation testing of proven specs with `fastc mutate`, spec files that agents can't approve (`specs.lock` gate, no MCP approve tool), misleading-contract lints, MCP server (including a standard-library lookup), Agent Skill and JSON diagnostics. Compiles to C11.
+- [fastC](https://github.com/fastc-lang/fastC) - Capability signatures a reviewer can read, contracts with counterexamples from `fastc prove`, mutation testing of proven specs with `fastc mutate`, spec files whose changes need a person's approval (`specs.lock` gate, no MCP approve tool, a CI check), misleading-contract lints, MCP server (including a standard-library lookup), Agent Skill and JSON diagnostics. Compiles to C11.
 - [Aver](https://github.com/jasisz/aver) - Effects in signatures, verify blocks and Lean proof export.
 - [Deed](https://github.com/deed-lang/deed) - Contracts, effect rows and explicit capabilities, built for code agents write and humans review.
 - [Fire](https://github.com/justrach/firelang) - Contracts and theorems for AI agents, native and WASM output.
